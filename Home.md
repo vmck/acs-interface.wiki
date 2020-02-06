@@ -1,2 +1,2 @@
-* [Test1](asda)
-* [Test2](dasd)
+* [[How To]]
+* [[Features]]
