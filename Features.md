@@ -37,6 +37,6 @@ Ex:
 
 ## Student Features
 
-### Download thee last submission
+### Download the last submission
  * Select *List all submissions*
  * You can download only the submission that is linked with your account - as a student
