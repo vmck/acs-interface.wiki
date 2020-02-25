@@ -6,7 +6,7 @@ There are specific actions that teaching assistants can run for an **asignment**
 ### Assignment
   * Download last submissions for code review
   * Download specific last submission for code reivew
-  * Run MOSS on the last submission - TODO
+  * Run MOSS on the last submission
   * Run submissons multiple times - TODO
 
 ### Submission
