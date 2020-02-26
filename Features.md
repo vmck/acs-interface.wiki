@@ -1,13 +1,16 @@
 ## Teaching Assistants features
 
-There are specific actions that teaching assistants can run for an **asignment** or for a
+There are specific actions that teaching assistants can run for an **assignment** or for a
 **submission**.
 
 ### Assignment
   * Download last submissions for code review
-  * Download specific last submission for code reivew
+  * Download specific last submission for code review
   * Run MOSS on the last submission
-  * Run submissons multiple times - TODO
+     * The assignment must have the correct programming language selected
+     * The process will take sometime to finish; **do not** refresh the page. 
+     After the check is done a link with the format `http://moss.stanford.edu/results/619603464`
+  * Run submissions multiple times - TODO
 
 ### Submission
   * Re-run submission in case there were some errors on the server side
@@ -26,7 +29,7 @@ Ex:
 +12.0: The homework is fabulous
 ```
 
-For substracing points from a homework the format is the following:
+For subtracting points from a homework the format is the following:
 ```
 -[number]: Text bad review
 ```
