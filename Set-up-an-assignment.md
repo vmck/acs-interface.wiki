@@ -42,13 +42,34 @@ NOTE: For the resources we recommend 1 cpu and 512 MB of ram or a maximum of 102
 
 The **[PENALTY]** section has the following option:
 * PenaltyWeights - comma separated values. These values are deducted from the student's total score if he sends his submission after the soft deadline. E.g.:  
+  
 Before 24h have passed after the soft deadline:  
-Student_score = Score_from_tests - PenaltyWeights[0]   
+--> Student_score = Score_from_tests - PenaltyWeights[0]   
+  
 After 24h but before 48h have passed after the soft deadline:  
-Student_score = Score_from_tests - PenaltyWeights[0] - PenaltyWeights[1]   
+--> Student_score = Score_from_tests - PenaltyWeights[0] - PenaltyWeights[1]   
 
 
 An example of a configured repository can be found [here](https://github.com/vmck/assignment).
 
 ## Configuring VMCK
-### TODO!
+  
+#### Requirements:
+* You need to have access to the **admin** page for V2 vmchecker.
+* You must have a course set up.
+
+#### Creating an assignment:
+1. Go to [https://v2.vmchecker.cs.pub.ro/admin/](https://v2.vmchecker.cs.pub.ro/admin/) and login
+2. Under `Interface` click on `Assignments`
+3. Click on `Add Assignment` in the upper right corner
+4. You will be presented with the following fields that you must fill:  
+  * **Course** - Select the course id to which your assignment belongs  
+  * **Code** - Unique identifier of your assignment. It should respect a pattern, like `{code_id}-{homework_number}`. (e.g. pc-01)  
+  * **Max Score** - Maximum score of your assignment. Usually it excludes any bonus points for the assignment. This field is only for esthetic reasons and it does not influence any logic. (_Note_: the minimum score is 0, if the total score is negative it will be clipped)  
+  * **Deadline soft** - The date and time after which the penalty points apply to a submission's score.  
+  * **Deadline hard** - The date and time after which a student is unable to upload.  
+  * **Min time between uploads** - Time, in seconds, before a student can create a new submission.  
+  * **Repo url** - URL to the github repository where the checker is published (e.g.: `https://github.com/vmck/assignment`)
+  * **Repo branch** - Name of the branch for that repository (_Note_: Left empty, it defaults to `master`)
+  * **Repo path** - Path to the folder where your checker is located (e.g. path/in/repository). 
+  * **Language** - The programming language in which the students' solutions will be coded. This is intended to let MOSS know what programming language is used.(_Note_: If you do not intend to use MOSS you can leave the setting on default, i.e. `c`)
