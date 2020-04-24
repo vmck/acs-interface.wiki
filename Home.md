@@ -1,3 +1,3 @@
 * [[How To]]
-* [[Set up an assignment]]
+   * [[Set up an assignment]]
 * [[Features]]
