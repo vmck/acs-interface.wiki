@@ -2,3 +2,4 @@
    * [[Set up an assignment]]
 * [[Features]]
 * [[Teaching Assistent Guide]]
+* [[Student]]
