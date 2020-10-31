@@ -25,6 +25,8 @@
 3. You will be presented with a pop-up that has a text area.
 4. Write your review, after which you can click **Finish review** to submit it.
 
+More on the pattern for the review text [here](https://github.com/vmck/acs-interface/wiki/Features#review-submissions).
+
 ## Reveal score
 1. Go to the **assignment result** page (/assignment/<course_id>/<assignment_id>).
 2. Near the top there is a button named **Reveal**.
