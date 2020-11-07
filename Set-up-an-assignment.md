@@ -1,6 +1,6 @@
 Setting up an assignment has three parts:
 1. [Building a VM image specific to your requirements](#building-a-vm-image)
-2. Configuring a GitHub repository
+2. [Configuring a GitHub repository](#Configuring-a-github-repository)
 3. Configuring VMCK v2 to supply itself from that repo
 
 ***
@@ -9,7 +9,7 @@ Setting up an assignment has three parts:
 
 This is the part where you customize the submissions' testing environment. Please refer to [vmck/image-builder](https://github.com/vmck/image-builder) on how to build such an image. If you built your image by creating a branch on vmck/image-builder then your VM image is already deployed on the server otherwise if you built it locally you must have it archived as a `tar.gz` and moved on the VMCK server. To do so contact one of the maintainers.
 
-## Configuring a github repository
+## Configuring a GitHub repository
 
 You can use an existing repository by creating a folder or a new branch. You can also use a new repository if you wish. In there you must have the following files:
 * checker.sh
