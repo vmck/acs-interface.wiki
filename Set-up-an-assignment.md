@@ -1,6 +1,6 @@
 Setting up an assignment has three parts:
-1. Building a VM image specific to your requirements
-2. Configuring a github repository
+1. [Building a VM image specific to your requirements](#Building a VM image)
+2. Configuring a GitHub repository
 3. Configuring VMCK v2 to supply itself from that repo
 
 ***
