@@ -20,7 +20,7 @@
 4. You can either select **Download last submissions for review** which will give you an archive with the last submission of every user. The archive contains the submissions as zip files with the name **<student_id>-<submission_id>.zip**. If you select **Download all submissions for review** you will get a similar archive with the same naming convention, but it will have all the submissions sent to that assignment.
 
 ## Review a submission
-1. Go to the **submission result** page (/submission/<submission_id). 
+1. Go to the **submission result** page (/submission/<submission_id>). 
 2. Near the top of the page there is a button titled **Review**.
 3. You will be presented with a pop-up that has a text area.
 4. Write your review, after which you can click **Finish review** to submit it.
