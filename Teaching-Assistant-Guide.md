@@ -9,7 +9,7 @@
 * [Reveal score](#reveal-score)
 
 ## Download a single submission
-1. Go to the **submission result** page (/submission/<submission_id). 
+1. Go to the **submission result** page (/submission/<submission_id>). 
 2. Near the top of the page there is a button titled **Download**.
 3. After clicking it the submission will be downloaded your device with the title **${submission_id}.zip**.
 
