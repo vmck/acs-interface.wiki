@@ -13,10 +13,10 @@ click **OK**. If everything is ok, you should see a new course when you enter th
 the admin interface.
 
 ## How to add a new teaching assistant
-For this the *admin* user should go to the *Course* page and select the
-The TAS has the following **permissions**:
-* add/change/remove assignments for the course where they were added as TAS
-* add/change/remove submissions for the course where they were added as TAS
+* For this the *admin* user should go to the *Course* page on the admin site (/admin). 
+* Select the course for which you want to add a new TA.
+* Select the users that you want to become TAs from the list on the left and move them to the list on the right.
+* Save your changes.
 
 ## Add new superusers
 You can do this by:
