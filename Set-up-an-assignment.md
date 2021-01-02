@@ -13,6 +13,8 @@ To do so contact one of the maintainers.
 
 [Rsync](https://www.digitalocean.com/community/tutorials/how-to-use-rsync-to-sync-local-and-remote-directories) is used to synchronize the images from the ```CI``` (where the image is built) and the ```Compute``` (where we run the assignments).
 
+The sync cron job runs (at the moment) every 1 minute, but because the sync process might take some time (to copy the images from the ```CI``` to the ```Compute``` machines) we recommend waiting for at least 5 minutes.
+
 ## Configuring a GitHub repository
 
 You can use an existing repository by creating a folder or a new branch. You can also use a new repository if you wish. In there you must have the following files:
