@@ -7,7 +7,11 @@ Setting up an assignment has three parts:
 
 ## Building a VM image
 
-This is the part where you customize the submissions' testing environment. Please refer to [vmck/image-builder](https://github.com/vmck/image-builder) on how to build such an image. If you built your image by creating a branch on vmck/image-builder then your VM image is already deployed on the server otherwise if you built it locally you must have it archived as a `tar.gz` and moved on the VMCK server. To do so contact one of the maintainers.
+This is the part where you customize the submissions' testing environment. Please refer to [vmck/image-builder](https://github.com/vmck/image-builder) on how to build such an image. If you built your image by creating a branch on ```vmck/image-builder``` then your VM image is already deployed on the server otherwise if you built it locally you must have it archived as a `tar.gz` and moved on the VMCK server.
+
+To do so contact one of the maintainers.
+
+[Rsync](https://www.digitalocean.com/community/tutorials/how-to-use-rsync-to-sync-local-and-remote-directories) is used to synchronize the images from the ```CI``` (where the image is built) and the ```Compute``` (where we run the assignments).
 
 ## Configuring a GitHub repository
 
