@@ -10,7 +10,8 @@ In that file, there are specified different variables that are used at runtime t
 * ```PROFILE``` - used for profiling - **NOT** intended to be used in production - [silk](https://silk.readthedocs.io/en/latest/) it is used for this
 * ```BLOCK_SIZE``` - the size of a chunk of data, it is used when downloading a homework
 * ```EVALUATOR_BACKEND``` - select what to use when spinning up the machines for evaluating a homework
-* ```VMCK_API_URL``` - used for local testing and for constructing the callback URL that a machine would call when the homework finished testing
+* ```VMCK_API_URL``` - used when a new assignment is sent by the student to correctly create the POST request
+* ```ACS_INTERFACE_ADDRESS``` - used for constructing the callback URL that a machine would call when the homework finished testing
 * ```MANAGER_MEMORY``` - memory used by a container to run the evaluation script - **NOTE**: this is not the memory used by the machine where the assignment would run.
 * ```MANAGER_MHZ``` - MHz used by a container to run the evaluation script - **NOTE**: this is not the CPU power used by the machine where the assignment would run.
 * ```MANAGER_TAG``` - tag (== branch) used by the container to run the evaluation script
